@@ -1,0 +1,23 @@
+{
+  "name": "pi-vertex-anthropic",
+  "version": "0.1.0",
+  "description": "Pi extension that registers Anthropic Claude models served through Google Vertex AI.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "vertex-ai",
+    "anthropic",
+    "claude"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
